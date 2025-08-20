@@ -22,7 +22,7 @@ const ServicePage = () => {
     {
       title: "Learn. Execute. Earn.",
       description:
-        "We don&apos;t just teach — we help you to implement what you had learned through our course in our Earning Program and get rewards.",
+        "We don't just teach — we help you to implement what you had learned through our course in our Earning Program and get rewards.",
       icon: <Bolt className="text-yellow-400" style={{ fontSize: "2.5rem" }} />,
     },
     {
@@ -34,7 +34,7 @@ const ServicePage = () => {
     {
       title: "Your Growth Platform",
       description:
-        "Whether you&apos;re starting out or upskilling, our model gives you clarity, structure, and confidence.",
+        "Whether you're starting out or upskilling, our model gives you clarity, structure, and confidence.",
       icon: (
         <TrendingUp className="text-green-400" style={{ fontSize: "2.5rem" }} />
       ),
@@ -45,7 +45,7 @@ const ServicePage = () => {
     {
       title: "Beginner-Friendly Approach",
       description:
-        "Every module breaks down complex topics into beginner-friendly steps — whether it&apos;s marketing or freelancing, we make it easy to understand and apply.",
+        "Every module breaks down complex topics into beginner-friendly steps — whether it's marketing or freelancing, we make it easy to understand and apply.",
       icon: (
         <SchoolOutlined
           className="text-blue-400"
@@ -56,7 +56,7 @@ const ServicePage = () => {
     {
       title: "Flexible Learning",
       description:
-        "Whether you&apos;re in college or working part-time, our self-paced model fits your lifestyle. Learn on your time, your terms.",
+        "Whether you're in college or working part-time, our self-paced model fits your lifestyle. Learn on your time, your terms.",
       icon: (
         <Schedule className="text-purple-400" style={{ fontSize: "2.5rem" }} />
       ),

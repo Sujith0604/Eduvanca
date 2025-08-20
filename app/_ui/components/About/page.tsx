@@ -85,7 +85,7 @@ const About = () => {
               <div className="flex items-start gap-3">
                 <span className="text-yellow-600 font-bold">✓</span>
                 <span className=" text-gray-600">
-                  What freelancing really is (and isn&apos;t)
+                  What freelancing really is
                 </span>
               </div>
               <div className="flex items-start gap-3">
@@ -113,7 +113,7 @@ const About = () => {
         {/* Stats Section */}
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="bg-blue-600 text-white p-6 rounded-xl text-center">
-            <p className="text-3xl font-bold mb-2">100+</p>
+            <p className="text-3xl font-bold mb-2">10+</p>
             <p className="text-blue-100">Students Trained</p>
           </div>
           <div className="bg-yellow-400 text-blue-900 p-6 rounded-xl text-center">

@@ -15,18 +15,18 @@ const FAQ = () => {
     {
       question: "What will I learn in this system?",
       answer:
-        "You&apos;ll start with the basics of digital marketing (SEO, social media, ads, funnels), move into freelancing skills (client handling, portfolio creation, pricing), and finally implement what you&apos;ve learned through guided tasks.",
+        "You'll start with the basics of digital marketing (SEO, social media, ads, funnels), move into freelancing skills (client handling, portfolio creation, pricing), and finally implement what you've learned through guided tasks.",
     },
     {
       question: "What is the follow-up program mentioned in the course?",
       answer:
-        "This program offers generating side hustle which can be very useful for students as well as other professions who are seeking secondary income, not complicated you just apply what you&apos;ve learnt from the course. The margin of per reward is higher which will be an ultimate win-win for you. More detailed instructions for this program is attached at the end of our course.",
+        "This program offers generating side hustle which can be very useful for students as well as other professions who are seeking secondary income, not complicated you just apply what you've learnt from the course. The margin of per reward is higher which will be an ultimate win-win for you. More detailed instructions for this program is attached at the end of our course.",
     },
     {
       question:
-        "What if I&apos;m not interested in the earning program after the course?",
+        "What if I'm not interested in the earning program after the course?",
       answer:
-        "That&apos;s completely okay! The follow-up program is optional. Even if you choose not to participate, you still gain full value from the course content and certification.",
+        "That's completely okay! The follow-up program is optional. Even if you choose not to participate, you still gain full value from the course content and certification.",
     },
   ];
 

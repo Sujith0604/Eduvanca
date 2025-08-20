@@ -101,28 +101,17 @@ const Pricing = () => {
         {/* Testimonials/Trust Signals */}
         <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-xl shadow-md text-center">
-            <div className="text-blue-600 text-3xl font-bold mb-2">500+</div>
+            <div className="text-blue-600 text-3xl font-bold mb-2">10+</div>
             <div className="text-gray-600">Students Enrolled</div>
           </div>
           <div className="bg-white p-6 rounded-xl shadow-md text-center">
-            <div className="text-blue-600 text-3xl font-bold mb-2">4.9★</div>
+            <div className="text-blue-600 text-3xl font-bold mb-2">4.7★</div>
             <div className="text-gray-600">Average Rating</div>
           </div>
           <div className="bg-white p-6 rounded-xl shadow-md text-center">
             <div className="text-blue-600 text-3xl font-bold mb-2">24/7</div>
             <div className="text-gray-600">Support Available</div>
           </div>
-        </div>
-
-        {/* Money Back Guarantee */}
-        <div className="mt-12 text-center bg-white p-6 rounded-xl shadow-sm border border-blue-100 max-w-2xl mx-auto">
-          <div className="text-blue-600 font-bold mb-2">
-            30-Day Money Back Guarantee
-          </div>
-          <p className="text-gray-600">
-            We&apos;re so confident you&apos;ll love our courses that we offer a
-            full refund if you&apos;re not satisfied within 30 days.
-          </p>
         </div>
       </div>
     </section>
