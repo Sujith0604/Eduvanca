@@ -35,10 +35,10 @@ const Contact = () => {
               Email Us
             </h3>
             <Link
-              href="mailto:eduvanca24@gmail.com"
+              href="mailto:contact@eduvanca.com"
               className="text-blue-600 hover:text-blue-800 transition-colors text-lg"
             >
-              eduvanca24@gmail.com
+              contact@eduvanca.com
             </Link>
           </div>
 

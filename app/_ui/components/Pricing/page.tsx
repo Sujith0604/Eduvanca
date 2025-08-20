@@ -12,7 +12,7 @@ const Pricing = () => {
     "Community support and mentorship",
   ];
 
-  const paymentUrl = "https://eduvanca24.systeme.io/payment";
+  const paymentUrl = "https://eduvanca24.systeme.io/payment-gateway";
 
   return (
     <section id="pricing" className="py-20 bg-gray-50">

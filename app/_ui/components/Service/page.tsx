@@ -151,7 +151,7 @@ const ServicePage = () => {
             Join thousands of students who&apos;ve accelerated their careers
             with our proven system.
           </p>
-          <Link href="https://eduvanca24.systeme.io/payment">
+          <Link href="https://eduvanca24.systeme.io/payment-gateway">
             <button className="px-8 py-3 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-semibold rounded-lg shadow-lg transition-all transform hover:scale-105">
               Enroll Now
             </button>

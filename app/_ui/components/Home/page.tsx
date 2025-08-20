@@ -37,7 +37,7 @@ const HomePage = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Link href="https://eduvanca24.systeme.io/payment">
+              <Link href="https://eduvanca24.systeme.io/payment-gateway">
                 {" "}
                 <button className="px-8 py-3 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-semibold rounded-lg shadow-lg transition-all transform hover:scale-105 flex items-center gap-2">
                   Get Started <ArrowForward className="ml-2" />
@@ -57,7 +57,7 @@ const HomePage = () => {
           <div className="lg:w-1/2 flex justify-center">
             <div className="relative w-full max-w-xl aspect-square">
               <Image
-                src="/hero.avif"
+                src="https://eduvanca.com/hero.avif"
                 alt="Students learning"
                 fill
                 className="object-contain"

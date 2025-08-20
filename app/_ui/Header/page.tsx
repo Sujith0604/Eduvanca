@@ -77,7 +77,7 @@ const Header = ({ items }: HeaderProps) => {
               className="flex items-center"
             >
               <Image
-                src="/Eduvanca_logo.png"
+                src="https://eduvanca.com/Eduvanca_logo.png"
                 alt="Eduvanca Logo"
                 width={140}
                 height={100}

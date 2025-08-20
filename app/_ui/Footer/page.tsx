@@ -14,7 +14,7 @@ const Footer = () => {
           <div className="text-center md:text-left">
             <div className="mb-4">
               <Image
-                src="/footerLogo.jpg"
+                src="https://eduvanca.com/footerLogo.jpg"
                 alt="Eduvanca Logo"
                 width={150}
                 height={50}
@@ -120,12 +120,12 @@ const Footer = () => {
               </h3>
               <div className="flex items-center gap-2 text-gray-400 mb-4">
                 <Email className="text-blue-400" />
-                <a
-                  href="mailto:eduvanca24@gmail.com"
+                <Link
+                  href="mailto:contact@eduvanca.com"
                   className="hover:text-white transition"
                 >
-                  eduvanca24@gmail.com
-                </a>
+                  contact@eduvanca.com
+                </Link>
               </div>
 
               {/* WhatsApp Contact */}
