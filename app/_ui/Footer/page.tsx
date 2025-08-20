@@ -14,7 +14,7 @@ const Footer = () => {
           <div className="text-center md:text-left">
             <div className="mb-4">
               <Image
-                src="/footerLogo.jpeg"
+                src="/footerLogo.jpg"
                 alt="Eduvanca Logo"
                 width={150}
                 height={50}
