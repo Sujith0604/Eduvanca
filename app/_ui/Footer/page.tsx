@@ -1,6 +1,7 @@
 "use client";
 import { Email, Copyright } from "@mui/icons-material";
 import { Instagram, WhatsApp, LinkedIn } from "@mui/icons-material";
+import Image from "next/image";
 import Link from "next/link";
 
 const Footer = () => {
@@ -11,9 +12,15 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-8 mb-12">
           {/* Branding */}
           <div className="text-center md:text-left">
-            <h2 className="text-3xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">
-              LEARN-EXECUTE-EARN
-            </h2>
+            <div className="mb-4">
+              <Image
+                src="/footerLogo.jpeg"
+                alt="Eduvanca Logo"
+                width={150}
+                height={50}
+                className="mx-auto md:mx-0"
+              />
+            </div>
             <p className="text-gray-400 max-w-md mb-4">
               Your complete student growth system for digital marketing and
               freelancing success.
@@ -26,6 +33,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-pink-500 transition"
+                aria-label="Visit our Instagram"
               >
                 <Instagram fontSize="medium" />
               </a>
@@ -34,6 +42,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-blue-400 transition"
+                aria-label="Visit our LinkedIn"
               >
                 <LinkedIn fontSize="medium" />
               </a>
@@ -42,6 +51,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-green-500 transition"
+                aria-label="Chat with us on WhatsApp"
               >
                 <WhatsApp fontSize="medium" />
               </a>
@@ -49,7 +59,7 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
             <div>
               <h3 className="text-lg font-semibold mb-4 text-blue-400">
                 Legal
@@ -104,7 +114,7 @@ const Footer = () => {
                 </li>
               </ul>
             </div>
-            <div className="col-span-2 md:col-span-1">
+            <div>
               <h3 className="text-lg font-semibold mb-4 text-blue-400">
                 Contact
               </h3>
@@ -149,6 +159,7 @@ const Footer = () => {
             <Link
               href="https://accuratesoftwareandintegrators.com/"
               className="text-blue-400 hover:text-blue-300"
+              target="_blank"
             >
               ASI
             </Link>
